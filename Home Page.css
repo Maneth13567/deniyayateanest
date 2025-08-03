@@ -1,0 +1,222 @@
+*{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body{
+    padding: 0;
+    margin: 0;
+    background-color: #49db77;
+}
+
+nav{
+    position: fixed;
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(to right, #0078A8, #6DA34D);
+    z-index: 1000;
+}
+
+.Logo{
+    margin-left: 20%;
+    height: 8vh;
+    border-radius: 50%;
+    margin-top: 1vh;
+}
+
+.Name{
+    font-size: 150%;
+    font-weight: bolder;
+    color: rgb(0, 0, 0);
+    margin-left: 8%;
+}
+
+.up{
+    
+    width: 50%;
+    display: flex;
+}
+
+.navbar{
+    width: 80%;
+    margin-left: 25%;
+    font-weight: bolder;
+    font-style: italic;
+    font-size: 150%;
+    
+}
+.navli{
+    color: black;
+    text-decoration: none;
+    margin-left: 5%;
+}
+
+
+
+
+
+
+
+
+
+.One{
+    min-height: 80vh;
+    padding-top: 17vh; 
+    background: linear-gradient(135deg, #FFD700, #5abc85, #C70039);
+}
+
+.ll{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.card-list .card-item{
+    color: aliceblue;
+    width: 400px;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    backdrop-filter: blur(30px);
+    object-fit: cover;
+    margin-left: -4%;
+}
+
+
+.card-list .card-item .user-image {
+    width: 700px;
+    height: 500px;
+    border-radius: 50px;
+    margin-bottom: 40px;
+    padding: 4px;
+}
+
+
+
+
+
+#two{
+    height: 100vh;
+    width: 100%;
+    /*background: linear-gradient(to bottom, #F5EAD5, #F4C430);*/
+    background: linear-gradient(135deg, #FFD700, #5abc85, #C70039);
+    color: white; /* Optional text color if text overlays the map */
+
+}
+
+
+.aboutall{
+    padding-top: 5vh;
+    margin-left:5%;
+}
+.AboutUs{
+    font-size: 350%;
+}
+
+.About{
+    font-size: 150%;
+    font-weight: bold;
+    height: auto;
+    width: 60%;
+}
+
+.Mapimg{
+    height: 60vh;
+    width: auto;
+    margin-left: 70%;
+    margin-top: -55vh;
+}
+
+
+
+
+#CU{
+    height: 88vh;
+    background: linear-gradient(to right, #0078A8, #6DA34D);
+    display: flex;
+}
+
+.ContactUs{
+    margin-top: 10vh;
+    margin-left: 10%;
+    font-size: 150%;
+    font-weight: bolder;
+    color: rgb(0, 0, 0)
+}
+
+.ContactPara{
+    padding-top: 3vh;
+    font-size: 100%;
+    font-weight: bold;
+    font-style: italic;
+    color: #cdcdcd;
+}
+
+.ContactDetails{
+    padding-top: 5vh;
+    font-size: 150%;
+    font-weight: bold;
+    color: white;
+}
+
+.ContactDetails1{
+    display: flex;
+    width: auto;
+    gap: 5%;
+}
+
+.Phone{
+    height: 10vh;
+    width: auto;
+}
+
+.PhoneNo{
+    font-size: 50%;
+    font-weight: bold;
+}
+
+
+.ContactDetails2{
+    display: flex;
+    margin-top: 5vh;
+    gap: 5%;
+}
+.Email{
+    height: 10vh;
+    width: auto;
+}
+
+.EmailAdd{
+    font-size: 50%;
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+footer{
+    margin-top: -10vh;
+    height: 10vh;
+    background: linear-gradient(to bottom, #444444, #555555);
+}
+
+footer p{
+    color: antiquewhite;
+    font-size: 120%;
+    padding-top: 3.5vh;
+    text-align: center;
+}
+
+
+
+
+
+
+
